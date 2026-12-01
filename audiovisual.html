@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Audiovisual has moved — Daniel Domínguez Ruiz</title>
+    <meta name="description" content="Find the podcasts, short film and Mala Mía bar recreation on the Other work page." />
+    <meta name="robots" content="noindex, follow" />
+    <script>
+      // Vite replaces BASE_URL in development and in the static HTML build.
+      const aliases = {
+        '#page-title': '#other-work-title',
+        '#other-work-title': '#podcast',
+        '#film-title': '#short-film',
+        '#film-caption': '#pr-film-caption',
+      };
+      const hash = window.location.hash;
+      const anchor = Object.hasOwn(aliases, hash) ? aliases[hash] : hash;
+      window.location.replace('/other-work.html' + window.location.search + anchor);
+    </script>
+  </head>
+  <body>
+    <main>
+      <h1>Audiovisual has moved</h1>
+      <p>The podcasts, short film and Mala Mía bar recreation are now on the Other work page.</p>
+      <a href="/other-work.html">Continue to Other work</a>
+    </main>
+  </body>
+</html>

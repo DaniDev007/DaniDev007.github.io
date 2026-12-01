@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sound has moved — Daniel Domínguez Ruiz</title>
+    <meta name="description" content="Find compositions, sound-design examples and the full sound portfolio on the main portfolio page." />
+    <meta name="robots" content="noindex, follow" />
+    <script>
+      const aliases = {
+        '#main': '#sound',
+        '#page-title': '#sound',
+        '#work-title': '#sound',
+        '#listen-title': '#sound',
+      };
+      const hash = window.location.hash;
+      const anchor = Object.hasOwn(aliases, hash) ? aliases[hash] : (hash || '#sound');
+      window.location.replace('/' + window.location.search + anchor);
+    </script>
+  </head>
+  <body>
+    <main>
+      <h1>Sound has moved</h1>
+      <p>Compositions, sound-design examples and the full collection are now in the main portfolio’s Sound section. Game contributions are in Projects.</p>
+      <a href="/#sound">Continue to Sound</a>
+    </main>
+  </body>
+</html>
